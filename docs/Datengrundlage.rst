@@ -6,7 +6,7 @@ Das OWP-Tool stellt historische Zeitreihen sowie technische, wirtschaftliche und
 
 Die Standardwerte dienen als Ausgangspunkt für die Konfiguration eines Energiesystems. Sie sind weder als allgemeingültige Auslegungswerte noch als aktuelle Marktpreise oder rechtsverbindliche Angaben zu verstehen. Insbesondere Investitionskosten, Wirkungsgrade, Preisbestandteile und Förderannahmen sind für den jeweiligen Anwendungsfall zu überprüfen und gegebenenfalls anzupassen. Die angegebenen Werte beziehen sich auf den Ausgangszustand der Parametrierung; durch Auswahl von Datensätzen, Skalierung, Benutzereingaben oder den Import eines Energiesystems können sie überschrieben werden.
 
-**Hinweis zum Bearbeitungsstand:** Leere Quellenfelder und mit **TODO** gekennzeichnete Erläuterungen markieren Daten oder Annahmen, deren Herkunft bzw. Übertragbarkeit noch zu klären ist. Interne Bedien- und Modellvorgaben sind als solche gekennzeichnet und benötigen nicht zwingend eine externe Literaturquelle. Eine Übereinstimmung mit dem HTWP-Bericht belegt die dort dokumentierte Herkunft des Wertes, nicht automatisch seine Eignung für jede heutige Anwendung.
+**Hinweis zum Bearbeitungsstand:** Leere Quellenfelder und mit **TODO** gekennzeichnete Erläuterungen markieren Daten oder Annahmen, deren Herkunft bzw. Übertragbarkeit noch zu klären ist.
 
 Übersicht der Eingabedateien
 ============================
@@ -194,12 +194,12 @@ Anlagenübergreifende Parameter
      - Standardmäßig Einsatzoptimierung mit vorgegebener Kapazität.
    * - Nennwärmeleistung (``cap_N``)
      - 353 MW (WP, GuD, BHKW, Gaskessel, Elektrodenheizkessel)
-     -
-     - **TODO** – Wert entspricht gerundet der Engpassleistung des HTWP-Flensburger Bestandsnetzes; Übertragung auf alle Nennleistungen nicht belegt.
+     - [HTWP2024]_
+     - Wert entspricht gerundet der Engpassleistung des Flensburger Bestandsnetzes.
    * - Maximale Wärmekapazität (``cap_max``)
      - 353 MW (WP, GuD, BHKW, Gaskessel, Elektrodenheizkessel, externe Wärmequelle)
-     -
-     - **TODO** – Historischer Bezug zur Flensburger Engpassleistung plausibel; Übertragung auf alle Anlagentypen klären.
+     - [HTWP2024]_
+     - Wert entspricht gerundet der Engpassleistung des Flensburger Bestandsnetzes.
    * - Minimale Kapazität (``cap_min``, ``A_min``, ``Q_min``)
      - 0 MW / m² / MWh
      - Interne Modell-/Bedienvorgabe
@@ -822,8 +822,6 @@ Optimierungsparameter und weitere Bedienvorgaben
      - Interne Modell-/Bedienvorgabe
      - Startwert ergibt sich aus den obigen Referenzzahlen bzw. aus dem gewählten Datensatz.
 
-Die genannten Bedienvorgaben sind im Programmcode hinterlegt und keine externen Datensätze. Importierte eigene Energiesysteme bzw. eigene Zeitreihen werden von den Nutzenden bereitgestellt; ihre Herkunft kann das OWP-Tool nicht automatisch belegen. Platzhalter bei noch nicht ausgewählten Uploads sind keine fachlichen Standarddatensätze.
-
 Quellenverzeichnis
 ==================
 
@@ -863,7 +861,7 @@ Quellenverzeichnis
 
 .. [SolarKeymark2018] SPF Institut für Solartechnik (2018): Solar Keymark Certificate – Arcon-Sunmark HT-SolarBoost 35/10. http://www.solarkeymark.nl/DBF/PDF_Downloads/DS_579.pdf
 
-.. [DEA2020] Energinet.dk / Danish Energy Agency (2016, Update April 2020): Technology Data – Energy Plants for Electricity and District Heating Generation. https://ens.dk/sites/ens.dk/files/Statistik/technology_data_catalogue_for_el_and_dh_-_0009.pdf
+.. [DEA2020] Energinet.dk / Danish Energy Agency (2016, Update April 2020): Technology Data – Energy Plants for Electricity and District Heating Generation. https://ens.dk/sites/ens.dk/files/Statistik/technology_data_catalogue_for_el_and_dh\_-_0009.pdf
 
 .. [DEA2018] Energinet.dk (2018): Technology Data for Energy Storage. https://ens.dk/en/our-services/projections-and-models/technology-data/technology-data-energy-storage
 
