@@ -1,6 +1,6 @@
-~~~~~~~~~~~~~~~~~~~
-Anwendungsbeispiele
-~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+Quartierskonzept
+~~~~~~~~~~~~~~~~
 
 - Fragenschwerpunkt 2
 Wie gut und in welcher Form lassen sich reale Ergebnisse reproduzieren?

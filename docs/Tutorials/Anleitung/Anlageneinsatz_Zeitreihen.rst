@@ -62,7 +62,7 @@ Im Reiter **Anlageneinsatz** wird zunächst die **Geordnete Jahresdauerlinie des
 
 Für die Jahresdauerlinie werden die Werte jeder dargestellten Zeitreihe unabhängig voneinander nach absteigender Größe sortiert. Die zeitliche Reihenfolge des Jahres geht dabei verloren. Links stehen die höchsten Werte, rechts die niedrigsten Werte beziehungsweise Stunden ohne Einsatz.
 
-.. figure:: ../_static/images/erstes_energiesystem/jahresdauerlinie_referenz.png
+.. figure:: /_static/images/erstes_energiesystem/jahresdauerlinie_referenz.png
    :alt: Geordnete Jahresdauerlinien des Wärmebedarfs, des Gaskessels und des Blockheizkraftwerks im Referenzfall.
    :width: 100%
    :align: center
@@ -99,7 +99,7 @@ Tatsächlichen Anlageneinsatz untersuchen
 
 Unterhalb der Dauerlinie wird im Reiter **Anlageneinsatz** der **Tatsächliche Anlageneinsatz** dargestellt. Ohne Aggregation werden die Werte in ihrer zeitlichen Reihenfolge als Linien dargestellt. Dadurch kann nachvollzogen werden, welche Anlagen zu einem bestimmten Zeitpunkt gleichzeitig betrieben werden.
 
-.. figure:: ../_static/images/erstes_energiesystem/anlageneinsatz_referenz.png
+.. figure:: /_static/images/erstes_energiesystem/anlageneinsatz_referenz.png
    :alt: Chronologischer Anlageneinsatz von BHKW und Gaskessel sowie Wärmebedarf im Referenzfall.
    :width: 100%
    :align: center
@@ -201,7 +201,7 @@ Beispiel: Erweiterungsszenario vergleichen
 
 Im Erweiterungsszenario des gleichen Tutorials kommen eine optimierte Wärmepumpe und ein Wärmespeicher hinzu. Die jährliche Wärmebereitstellung verändert sich dadurch deutlich: Die Wärmepumpe stellt rund 51,3 GWh, das BHKW rund 40,9 GWh und der Gaskessel nur noch rund 30,6 GWh bereit.
 
-.. figure:: ../_static/images/erstes_energiesystem/jahresdauerlinie_erweiterung.png
+.. figure:: /_static/images/erstes_energiesystem/jahresdauerlinie_erweiterung.png
    :alt: Geordnete Jahresdauerlinien des Wärmebedarfs und des Anlageneinsatzes im Erweiterungsszenario.
    :width: 100%
    :align: center
@@ -210,7 +210,7 @@ Im Erweiterungsszenario des gleichen Tutorials kommen eine optimierte Wärmepump
 
 Die Dauerlinie zeigt, dass Wärmepumpe und BHKW über viele Stunden hohe Auslastungen erreichen, während der Gaskessel deutlich stärker in die Mittel- und Spitzenlast gedrängt wird als zuvor.
 
-.. figure:: ../_static/images/erstes_energiesystem/anlageneinsatz_erweiterung.png
+.. figure:: /_static/images/erstes_energiesystem/anlageneinsatz_erweiterung.png
    :alt: Chronologischer Anlageneinsatz im Erweiterungsszenario mit Wärmepumpe, BHKW, Gaskessel und Wärmespeicher.
    :width: 100%
    :align: center

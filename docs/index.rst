@@ -14,21 +14,21 @@
 
 ..  toctree::
     :maxdepth: 2
-    :caption: Anleitungen
+    :caption: Tutorials
     :hidden:
 
-    HowTo/Anlageneinsatz_Zeitreihen
-    HowTo/Waermespeicher
-    HowTo/Optimierungsgrenzen_Sensitivitaeten
+    Tutorials/Anleitung
+    Tutorials/Anwendungsbeispiele
 
 ..  toctree::
     :maxdepth: 2
     :caption: Dokumentation
     :hidden:
 
-    Dokumentation/Energiesystemoptimierung
+    Dokumentation/Datengrundlage
+    Dokumentation/Modellierung
     Dokumentation/Solver
-    Datengrundlage
+    z_Literatur
 
 ..  toctree::
     :maxdepth: 2
@@ -37,4 +37,4 @@
 
     Entwicklung/whats_new
     Entwicklung/Veroeffentlichungen
-    Entwicklung/Anleitung
+    Entwicklung/Beitragen
