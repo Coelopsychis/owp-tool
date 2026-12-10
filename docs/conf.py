@@ -30,14 +30,6 @@ extensions = [
     'sphinx.ext.mathjax',
 ]
 
-mathjax3_config = {
-    'tex': {
-        'tags': 'all',
-        'tagSide': 'right',
-        'tagIndent': '0em',
-    }
-}
-
 # landing page
 # master_doc = 'contents'
 # names, years, etc
